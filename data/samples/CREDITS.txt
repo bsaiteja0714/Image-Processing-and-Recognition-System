@@ -1,0 +1,7 @@
+china.jpg   by danielbuechele, CC BY 2.0, https://www.flickr.com/photos/danielbuechele/6061409035/
+flower.jpg  by vultilion,      CC BY 2.0, https://www.flickr.com/photos/vultilion/6056698931/
+Both were obtained through scikit-learn (sklearn.datasets.load_sample_images) and reduced to 480 pixels.
+
+../digits.npz: E. Alpaydin and C. Kaynak, Optical Recognition of Handwritten Digits (1998),
+UCI Machine Learning Repository, CC BY 4.0, https://doi.org/10.24432/C50P49. This is the
+1,797-digit part distributed with scikit-learn.
